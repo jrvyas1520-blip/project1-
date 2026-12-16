@@ -90,14 +90,14 @@ elif choice == "3":
                     student[5] = new_subject
                     offered_subjects.add(new_subject)
                 
-                # Keep students_dict synchronized
-                students_dict[upd_id] = {
-                    "id_dob": student[6],
+                students_dict[upd_id]={ "id_dob": student[6],
                     "name": student[0],
                     "age": student[2],
                     "grade": student[3],
-                    "subject": student[5]
-                }
+                    "subject": student[5]}
+
+                
+                
                 print("student information updated successfully!")
                 break
         if not found:
